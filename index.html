@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JALYUZI HOME — Zamonaviy jalyuzilar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <a href="#" class="logo">JALYUZI<span>HOME</span></a>
+
+  <nav id="navbar">
+    <a href="#home">Bosh sahifa</a>
+    <a href="#products">Mahsulotlar</a>
+    <a href="#about">Biz haqimizda</a>
+    <a href="#contact">Aloqa</a>
+  </nav>
+
+  <div class="header-actions">
+    <button id="themeBtn" class="icon-btn">🌙</button>
+    <button id="cartBtn" class="icon-btn">🛒 <span id="cartCount">0</span></button>
+    <button id="loginBtn" class="login-btn">Kirish</button>
+    <button id="menuBtn" class="icon-btn menu-btn">☰</button>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="small-title">UYINGIZ UCHUN ZAMONAVIY YECHIM</p>
+    <h1>Derazalaringizga <span>yangi ko‘rinish</span> bering!</h1>
+    <p>Har xil rang va dizayndagi sifatli jalyuzilar. Uyingiz va ofisingiz uchun eng yaxshi tanlov.</p>
+    <a href="#products" class="main-btn">Mahsulotlarni ko‘rish →</a>
+  </div>
+
+  <div class="carousel">
+    <div class="slides">
+      <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85" alt="Zamonaviy interyer">
+      <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85" alt="Uy interyeri">
+      <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85" alt="Zamonaviy xona">
+    </div>
+    <button class="slide-btn prev" id="prevBtn">❮</button>
+    <button class="slide-btn next" id="nextBtn">❯</button>
+    <div class="dots" id="dots"></div>
+  </div>
+</section>
+
+<section class="features">
+  <div>🚚 <h3>Yetkazib berish</h3><p>Qulay yetkazib berish xizmati</p></div>
+  <div>⭐ <h3>Yuqori sifat</h3><p>Sifatli materiallar</p></div>
+  <div>📏 <h3>O‘lchamga mos</h3><p>Buyurtma asosida tayyorlash</p></div>
+  <div>☎️ <h3>Maslahat</h3><p>Mutaxassislar yordami</p></div>
+</section>
+
+<section class="products-section" id="products">
+  <div class="section-heading">
+    <p class="small-title">BIZNING KATALOG</p>
+    <h2>Jalyuzi mahsulotlari</h2>
+    <p>O‘zingizga mos dizayn va rangni tanlang</p>
+  </div>
+
+  <div class="filters">
+    <button class="filter active" data-category="all">Barchasi</button>
+    <button class="filter" data-category="zebra">Zebra</button>
+    <button class="filter" data-category="roller">Rulonli</button>
+    <button class="filter" data-category="vertical">Vertikal</button>
+    <button class="filter" data-category="wood">Yog‘och</button>
+    <button class="filter" data-category="roman">Rim</button>
+  </div>
+
+  <div class="products-grid" id="productsGrid"></div>
+</section>
+
+<section class="about-section" id="about">
+  <div>
+    <p class="small-title">JALYUZI HOME</p>
+    <h2>Uyingizga chiroy va qulaylik olib kiramiz</h2>
+    <p>Biz turli xil jalyuzilarni taklif qilamiz. Har bir mahsulot xonangiz dizayni, deraza o‘lchami va istagingizga mos tanlanishi mumkin.</p>
+    <a href="#contact" class="main-btn">Biz bilan bog‘lanish</a>
+  </div>
+  <div class="about-image">
+    <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85" alt="Zamonaviy uy interyeri">
+  </div>
+</section>
+
+<section class="contact-section" id="contact">
+  <p class="small-title">BIZ BILAN BOG‘LANING</p>
+  <h2>Buyurtma berishga tayyormisiz?</h2>
+  <p>Bizga murojaat qiling, sizga mos jalyuzini tanlashda yordam beramiz.</p>
+  <a href="tel:+998900000000" class="main-btn">📞 Qo‘ng‘iroq qilish</a>
+</section>
+
+<footer>
+  <a href="#" class="logo">JALYUZI<span>HOME</span></a>
+  <p>© 2026 JALYUZI HOME. Barcha huquqlar himoyalangan.</p>
+</footer>
+
+<!-- Ro‘yxatdan o'tish oynasi -->
+<div class="modal" id="loginModal">
+  <div class="modal-box">
+    <button class="close" data-close="loginModal">×</button>
+    <h2>Ro‘yxatdan o‘tish</h2>
+    <input type="text" id="userName" placeholder="Ismingiz">
+    <input type="tel" id="userPhone" placeholder="Telefon raqamingiz">
+    <button class="main-btn full-btn" id="registerBtn">Ro‘yxatdan o‘tish</button>
+    <p id="registerMessage"></p>
+  </div>
+</div>
+
+<!-- Savatcha oynasi -->
+<div class="modal" id="cartModal">
+  <div class="modal-box wide-box">
+    <button class="close" data-close="cartModal">×</button>
+    <h2>Savatchangiz</h2>
+    <div id="cartItems"></div>
+    <h3 id="cartTotal">Jami: 0 so‘m</h3>
+    <button class="main-btn full-btn" id="checkoutBtn">Buyurtma berish</button>
+  </div>
+</div>
+
+<!-- Buyurtma oynasi -->
+<div class="modal" id="orderModal">
+  <div class="modal-box">
+    <button class="close" data-close="orderModal">×</button>
+    <h2>Buyurtmani rasmiylashtirish</h2>
+    <input type="text" id="orderName" placeholder="Ismingiz">
+    <input type="tel" id="orderPhone" placeholder="Telefon raqamingiz">
+    <input type="text" id="orderAddress" placeholder="Manzilingiz">
+    <textarea id="orderNote" placeholder="Qo‘shimcha izoh (o‘lcham, rang va hokazo)"></textarea>
+    <button class="main-btn full-btn" id="sendOrderBtn">Buyurtmani yuborish</button>
+    <p id="orderMessage"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
